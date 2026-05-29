@@ -1,0 +1,141 @@
+/* ─── ROOT VARIABLES ─── */
+:root {
+  --bg: #000000;
+  --bg2: #050508;
+  --bg3: #0a0a0f;
+  --white: #ffffff;
+  --white2: #cccccc;
+  --white3: #888888;
+  --neon: #00aaff;
+  --neon2: #0066cc;
+  --neon3: #003388;
+  --neon-glow: rgba(0, 170, 255, 0.4);
+  --neon-glow-sm: rgba(0, 170, 255, 0.15);
+  --glass: rgba(0, 170, 255, 0.04);
+  --border: rgba(0, 170, 255, 0.2);
+  --border-white: rgba(255,255,255,0.08);
+  --mono: 'Share Tech Mono', monospace;
+  --display: 'Orbitron', sans-serif;
+  --body: 'Rajdhani', sans-serif;
+}
+
+/* ─── RESET ─── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--body);
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--neon2); border-radius: 2px; }
+
+/* ─── SELECTION ─── */
+::selection { background: var(--neon2); color: var(--bg); }
+
+/* ─── CANVAS BG ─── */
+#bg-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.35;
+}
+
+/* ─── MAIN ─── */
+main { position: relative; z-index: 1; }
+
+/* ─── SECTION WRAPPER ─── */
+section {
+  padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 6vw, 4rem);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-tag {
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  color: var(--neon);
+  letter-spacing: 0.3em;
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(1.4rem, 4vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
+
+.section-line {
+  width: 60px;
+  height: 2px;
+  background: var(--neon);
+  margin-top: 1rem;
+  box-shadow: 0 0 8px var(--neon);
+}
+
+/* ─── REVEAL ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ─── EMPTY STATE ─── */
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem 2rem;
+  display: none;
+}
+.empty-state.show { display: block; }
+.empty-state p {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--white3);
+  letter-spacing: 0.1em;
+}
+
+/* ─── GLITCH ─── */
+.glitch {
+  position: relative;
+}
+.glitch::before, .glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  opacity: 0;
+}
+.glitch:hover::before {
+  opacity: 0.5;
+  color: #ff0040;
+  clip-path: polygon(0 20%, 100% 20%, 100% 40%, 0 40%);
+  transform: translate(-2px, 1px);
+  animation: glitch1 0.3s steps(2) forwards;
+}
+.glitch:hover::after {
+  opacity: 0.5;
+  color: var(--neon);
+  clip-path: polygon(0 60%, 100% 60%, 100% 80%, 0 80%);
+  transform: translate(2px, -1px);
+  animation: glitch2 0.3s steps(2) forwards;
+}
+@keyframes glitch1 { 0%,100%{ transform: translate(-2px,1px); } 50%{ transform: translate(2px,-1px); } }
+@keyframes glitch2 { 0%,100%{ transform: translate(2px,-1px); } 50%{ transform: translate(-2px,1px); } }

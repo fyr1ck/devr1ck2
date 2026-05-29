@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles/index.css">
+<title>HC · PROJECTS HUB</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#"><span>HC</span> · PROJECTS</a>
+  <ul class="nav-links">
+    <li><a href="#projetos">[ projetos ]</a></li>
+    <li><a href="#timeline">[ timeline ]</a></li>
+    <li><a href="#tecnologias">[ tech ]</a></li>
+    <li><a href="https://devrick-gray.vercel.app/" target="_blank">[ portfólio ]</a></li>
+  </ul>
+  <div class="nav-status">
+    <div class="status-dot"></div>
+    SISTEMA ONLINE
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero" style="max-width:unset; padding-left: clamp(1rem,6vw,4rem); padding-right: clamp(1rem,6vw,4rem);">
+  <p class="hero-tag">// HENRIQUE CAMARGO · PROJECTS HUB v2.0</p>
+
+  <h1 class="hero-title glitch" data-text="MEUS PROJETOS">
+    MEUS <span class="glow">PROJETOS</span>
+  </h1>
+
+  <p class="hero-sub">
+    <span id="typewriter"></span><span class="hero-cursor"></span>
+  </p>
+
+  <div class="hero-btns">
+    <a href="#projetos" class="btn btn-primary">[[ Ver Projetos ]]</a>
+    <a href="https://devrick-gray.vercel.app/" target="_blank" class="btn btn-secondary">[ Portfólio Principal ]</a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-icon">◈</div>
+        <div class="stat-number" data-target="3"><span class="neon" id="stat1">0</span></div>
+        <div class="stat-label">PROJETOS CRIADOS</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">⬡</div>
+        <div class="stat-number" data-target="2400"><span class="neon" id="stat2">0</span>+</div>
+        <div class="stat-label">LINHAS DE CÓDIGO</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">✦</div>
+        <div class="stat-number" data-target="7"><span class="neon" id="stat3">0</span></div>
+        <div class="stat-label">TECNOLOGIAS</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">◎</div>
+        <div class="stat-number"><span class="neon" id="stat4">1</span>+</div>
+        <div class="stat-label">ANO ESTUDANDO</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROJETOS -->
+<section id="projetos" style="max-width:1200px">
+  <div class="section-header reveal">
+    <span class="section-tag">// MÓDULO DE PROJETOS</span>
+    <h2 class="section-title">PROJETOS EM DESTAQUE</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" data-filter="all">TODOS</button>
+    <button class="filter-btn" data-filter="html">HTML</button>
+    <button class="filter-btn" data-filter="css">CSS</button>
+    <button class="filter-btn" data-filter="javascript">JAVASCRIPT</button>
+    <button class="filter-btn" data-filter="aftereffects">AFTER EFFECTS</button>
+    <button class="filter-btn" data-filter="photoshop">PHOTOSHOP</button>
+  </div>
+
+  <div class="projects-grid" id="projects-grid">
+
+    <div class="project-card" data-techs="html css">
+      <div class="card-thumb">
+        <div class="card-thumb-placeholder">
+          <div>
+            <img src="SiteADV.png" alt="SiteADV">
+          </div>
+        </div>
+        <span class="card-badge">[ LIVE ]</span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="card-date">◎ 2025</span>
+          <span class="card-num">PROJECT_01</span>
+        </div>
+        <h3 class="card-title">Site Para Advogados</h3>
+        <p class="card-desc">Site institucional para escritório de advocacia, desenvolvido com foco em credibilidade, clareza das informações e experiência do usuário. O projeto apresenta áreas de atuação, equipe jurídica, contato e identidade visual alinhada ao setor jurídico.</p>
+        <div class="card-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+        <div class="card-actions">
+          <a href="#" class="card-btn card-btn-primary">[ VISUALIZAR ]</a>
+          <a href="#" class="card-btn card-btn-secondary">{ CÓDIGO }</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-techs="html css javascript">
+      <div class="card-thumb">
+        <div class="card-thumb-placeholder">
+          <div>
+            <img src="LandingPG.png" alt="LandingPG">
+          </div>
+        </div>
+        <span class="card-badge">[ LIVE ]</span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="card-date">◎ 2025</span>
+          <span class="card-num">PROJECT_02</span>
+        </div>
+        <h3 class="card-title">LANDING PAGE TECH</h3>
+        <p class="card-desc">Landing Page desenvolvida em inglês com foco em conversão, apresentação de serviços e experiência do usuário. O projeto utiliza um design moderno, responsivo e otimizado para destacar informações de forma clara e objetiva.</p>
+        <div class="card-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JAVASCRIPT</span>
+        </div>
+        <div class="card-actions">
+          <a href="#" class="card-btn card-btn-primary">[ VISUALIZAR ]</a>
+          <a href="#" class="card-btn card-btn-secondary">{ CÓDIGO }</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-techs="html css">
+      <div class="card-thumb">
+        <div class="card-thumb-placeholder">
+          <img src="Port.png" alt="">
+        </div>
+        <span class="card-badge">[ LIVE ]</span>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="card-date">◎ 2025</span>
+          <span class="card-num">PROJECT_04</span>
+        </div>
+        <h3 class="card-title">PORTFÓLIO PESSOAL v1</h3>
+        <p class="card-desc">Primeira versão do portfólio profissional. Estrutura semântica completa, responsividade mobile-first e identidade visual própria.</p>
+        <div class="card-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+        <div class="card-actions">
+          <a href="#" class="card-btn card-btn-primary">[ VISUALIZAR ]</a>
+          <a href="#" class="card-btn card-btn-secondary">{ CÓDIGO }</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      <p>[ NENHUM PROJETO ENCONTRADO PARA ESTE FILTRO ]</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" style="max-width:1200px; border-top: 1px solid var(--border-white);">
+  <div class="section-header reveal">
+    <span class="section-tag">// LINHA DO TEMPO</span>
+    <h2 class="section-title">EVOLUÇÃO & JORNADA</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2014 · ORIGEM</div>
+      <div class="timeline-event">PRIMEIRO CONTATO COM DESIGN</div>
+      <div class="timeline-desc">Início da jornada criativa com Photoshop — manipulação de imagens, composições digitais e identidades visuais. A base que moldou o olhar estético que carrego até hoje.</div>
+      <span class="timeline-tag">PHOTOSHOP · DESIGN GRÁFICO</span>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2015–2018 · EVOLUÇÃO</div>
+      <div class="timeline-event">DOMINANDO O MOTION DESIGN</div>
+      <div class="timeline-desc">Mergulho profundo no After Effects: motion graphics, animações de texto, VFX e composição de vídeo. Desenvolvimento de identidade visual própria para projetos criativos e capas de álbuns.</div>
+      <span class="timeline-tag">AFTER EFFECTS · MOTION · VFX</span>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2019–2024 · ESPECIALIZAÇÃO</div>
+      <div class="timeline-event">CRIATIVO PROFISSIONAL</div>
+      <div class="timeline-desc">Consolidação como editor de vídeo e designer — álbuns musicais, flyers, peças publicitárias e conteúdo audiovisual. Mais de 10 anos somando criatividade, técnica e referência visual.</div>
+      <span class="timeline-tag">PHOTOSHOP · AFTER EFFECTS · EDIÇÃO · ÁLBUNS</span>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2025 · Q1–Q2</div>
+      <div class="timeline-event">ENTRADA NO DESENVOLVIMENTO WEB</div>
+      <div class="timeline-desc">Decisão de unir criatividade e tecnologia. Primeiros projetos com HTML semântico, CSS e responsividade — trazendo o olhar de designer para o código.</div>
+      <span class="timeline-tag">HTML · CSS · FLEXBOX · GRID</span>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2025 · Q3–Q4</div>
+      <div class="timeline-event">JAVASCRIPT & PORTFÓLIO</div>
+      <div class="timeline-desc">Aprendizado de JavaScript com foco em DOM, lógica e interatividade. Lançamento do portfólio profissional com identidade cyberpunk — design e código caminhando juntos.</div>
+      <span class="timeline-tag">JAVASCRIPT · DOM · DESIGN SYSTEM</span>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2026 · AGORA</div>
+      <div class="timeline-event">FULL STACK EM PROGRESSO</div>
+      <div class="timeline-desc">Construção de aplicações completas com validações, animações avançadas e código limpo. A criatividade de 10+ anos de design alimentando cada projeto de desenvolvimento.</div>
+      <span class="timeline-tag">HTML · CSS · JS · EM EVOLUÇÃO</span>
+    </div>
+  </div>
+</section>
+
+<!-- TECNOLOGIAS -->
+<section id="tecnologias" style="max-width:1200px; border-top: 1px solid var(--border-white);">
+  <div class="section-header reveal">
+    <span class="section-tag">// ARSENAL TECNOLÓGICO</span>
+    <h2 class="section-title">TECH STACK</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <div class="tech-grid">
+    <div class="tech-card reveal">
+      <div class="tech-icon">🌐</div>
+      <div class="tech-name">HTML</div>
+      <div class="tech-level">MARKUP</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">🎨</div>
+      <div class="tech-name">CSS</div>
+      <div class="tech-level">STYLE</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">⚡</div>
+      <div class="tech-name">JAVASCRIPT</div>
+      <div class="tech-level">FRONTEND</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">🎬</div>
+      <div class="tech-name">AFTER EFFECTS</div>
+      <div class="tech-level">MOTION · 10+ ANOS</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">🖼️</div>
+      <div class="tech-name">PHOTOSHOP</div>
+      <div class="tech-level">DESIGN · 10+ ANOS</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">🔧</div>
+      <div class="tech-name">GIT</div>
+      <div class="tech-level">VERSION</div>
+    </div>
+    <div class="tech-card reveal">
+      <div class="tech-icon">🐙</div>
+      <div class="tech-name">GITHUB</div>
+      <div class="tech-level">REPOS</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><span>HC</span> · PROJECTS HUB</div>
+
+  <div class="footer-links">
+    <a href="https://github.com/fyr1ck" target="_blank" class="footer-link">⬡ GITHUB ↗</a>
+    <a href="https://www.linkedin.com/in/joao-henrique-camero-camargo-79935740a/" target="_blank" class="footer-link">in LINKEDIN ↗</a>
+    <a href="https://devrick-gray.vercel.app/" target="_blank" class="footer-link">◎ PORTFÓLIO ↗</a>
+    <a href="mailto:joao.jhcc19@gmail.com" class="footer-link">@ E-MAIL ↗</a>
+  </div>
+
+  <p class="footer-sys">HENRIQUE.CAMARGO · PROJECTS SYSTEM v2.0 · 2026</p>
+</footer>
+
+<script>
+// ─── CANVAS GRID + PARTICLES ───────────────────────────────
+const canvas = document.getElementById('bg-canvas');
+const ctx = canvas.getContext('2d');
+let W, H, particles = [];
+
+function resize() {
+  W = canvas.width = window.innerWidth;
+  H = canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+function drawGrid() {
+  ctx.strokeStyle = 'rgba(0,100,200,0.08)';
+  ctx.lineWidth = 0.5;
+  const sz = 60;
+  for (let x = 0; x < W; x += sz) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  }
+  for (let y = 0; y < H; y += sz) {
+    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+  }
+}
+
+class Particle {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * W;
+    this.y = Math.random() * H;
+    this.vx = (Math.random() - 0.5) * 0.3;
+    this.vy = -Math.random() * 0.5 - 0.1;
+    this.alpha = Math.random() * 0.5 + 0.1;
+    this.size = Math.random() * 1.5 + 0.5;
+  }
+  update() {
+    this.x += this.vx; this.y += this.vy; this.alpha -= 0.001;
+    if (this.alpha <= 0 || this.y < 0) this.reset();
+  }
+  draw() {
+    ctx.save();
+    ctx.globalAlpha = this.alpha;
+    ctx.fillStyle = '#00aaff';
+    ctx.shadowColor = '#00aaff';
+    ctx.shadowBlur = 4;
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+  }
+}
+
+for (let i = 0; i < 60; i++) particles.push(new Particle());
+
+function animateCanvas() {
+  ctx.clearRect(0, 0, W, H);
+  drawGrid();
+  particles.forEach(p => { p.update(); p.draw(); });
+  requestAnimationFrame(animateCanvas);
+}
+animateCanvas();
+
+// ─── TYPEWRITER ────────────────────────────────────────────
+const text = "Uma coleção dos projetos que desenvolvi utilizando HTML, CSS, JavaScript e outras tecnologias.";
+const el = document.getElementById('typewriter');
+let i = 0;
+function type() {
+  if (i < text.length) {
+    el.textContent += text[i++];
+    setTimeout(type, 30 + Math.random() * 20);
+  }
+}
+setTimeout(type, 1200);
+
+// ─── COUNTERS ──────────────────────────────────────────────
+function animateCounter(el, target, dur = 1800) {
+  const start = performance.now();
+  const update = (now) => {
+    const progress = Math.min((now - start) / dur, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.floor(ease * target);
+    if (progress < 1) requestAnimationFrame(update);
+    else el.textContent = target;
+  };
+  requestAnimationFrame(update);
+}
+
+const statsEl = document.getElementById('stats');
+let counted = false;
+const statsObserver = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting && !counted) {
+    counted = true;
+    animateCounter(document.getElementById('stat1'), 6);
+    animateCounter(document.getElementById('stat2'), 2400);
+    animateCounter(document.getElementById('stat3'), 7);
+  }
+}, { threshold: 0.4 });
+statsObserver.observe(statsEl);
+
+// ─── REVEAL ON SCROLL ──────────────────────────────────────
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal, .timeline-item').forEach(el => revealObserver.observe(el));
+
+// ─── FILTER ────────────────────────────────────────────────
+const filterBtns = document.querySelectorAll('.filter-btn');
+const cards = document.querySelectorAll('.project-card');
+const emptyState = document.getElementById('empty-state');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const filter = btn.dataset.filter;
+    let visible = 0;
+
+    cards.forEach(card => {
+      const techs = card.dataset.techs || '';
+      const show = filter === 'all' || techs.includes(filter);
+      if (show) {
+        card.classList.remove('hidden');
+        card.style.animation = 'none';
+        card.offsetHeight;
+        card.style.animation = 'fadeUp 0.4s ease forwards';
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+
+    emptyState.classList.toggle('show', visible === 0);
+  });
+});
+
+// ─── STAGGER CARD ENTRY ────────────────────────────────────
+const cardsObserver = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '0';
+      e.target.style.transform = 'translateY(30px)';
+      setTimeout(() => {
+        e.target.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }, 100 * (Array.from(cards).indexOf(e.target) % 3));
+      cardsObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.05 });
+cards.forEach(c => cardsObserver.observe(c));
+</script>
+</body>
+</html>

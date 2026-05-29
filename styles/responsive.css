@@ -1,0 +1,13 @@
+/* ─── MOBILE ─── */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .tech-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  footer { flex-direction: column; }
+}
+ 
+@media (max-width: 480px) {
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .card-actions { flex-direction: column; }
+}
